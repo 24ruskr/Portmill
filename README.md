@@ -45,7 +45,7 @@ Portmill сначала проверяет, отдаёт ли сервер фа�
 
 Мы в [Telegram](https://t.me/ITKONTORA) и [MAX](https://max.ru/join/pYTjXP7FCZUMW5V9tlWNSVsHsy_sfvjb14GIgTwo7fk).
 
-Если разбор пригодился, можно [поддержать автора](https://dzen.ru/itkontora?donate=true). Спасибо!
+Если проект пригодился, можно [поддержать автора](https://dzen.ru/itkontora?donate=true). Спасибо!
 
 ## Совместимость
 
